@@ -56,7 +56,7 @@ Read what already exists first: the brand context document, the latest analysis,
 Then ask what is still open, **at most four questions in one message**:
 
 1. **The lenses.** Customers, competitors, the product, or all three. A run may fill one lens or all.
-2. **The brands.** The ones the user tracks, the ones they name or the brief lists, and same-industry brands you find. With no list and no Feed, ask for three to five names. Say which list you will use.
+2. **The brands.** The ones the user tracks, the ones they name or the brief lists, and same-industry brands you find. With no list, Feed's longest runners in the industry; with no Feed either, ask for three to five names. Say which list you will use.
 3. **The market and its languages.** Country, languages and dialects the customers write in. Search in each.
 4. **What it builds on.** The winning core, the open hypotheses and the untested angles from the analysis.
 
@@ -80,7 +80,11 @@ For each source, keep:
 
 **Where to look, in order:**
 
-1. **Held data: the competitor library in the ad-tagging tool.** Use it first; it is already collected. With the Creativity connector, that is Feed: `creativity_get_feed_tracked` (the brands the team tracks), `creativity_get_feed_brand` (one brand's live ads, formats, landing pages and similar brands, by name, page id or website), `creativity_search_feed_ads` (ads by words, industry or format, sorted `longest` or by `copies`) and `creativity_get_feed_library` (the ads the team saved). Use them only when they are listed and answer for the workspace; when they refuse or are absent, say so in one line and use the web. Saving an ad or tracking a brand is done in Creativity's Feed.
+1. **Held data: the competitor library in the ad-tagging tool.** Use it first; it is already collected. With the Creativity connector, that is Feed: `creativity_get_feed_tracked` (the brands the team tracks), `creativity_get_feed_brand` (one brand's live ads, formats, landing pages and similar brands, by name, page id or website), `creativity_search_feed_ads` (ads by words, industry or format, sorted `longest` or by `copies`) and `creativity_get_feed_library` (the ads the team saved). Use them whenever they are listed: they read Feed for every workspace of the account. Only when they refuse ("Feed is not open") or are absent, say so in one line and use the web. Saving an ad or tracking a brand is done in Creativity's Feed.
+   - **Feed through another workspace** (until Feed is open to every workspace). A result with `feed_via` was read through that workspace's Feed, because the one you research has it closed. Say so once in the Scope ("Feed read through optima"). Its tracked brands and saved ads are that workspace's: never call them the user's competitors. Keep passing the workspace you research; never switch to the web while a Feed tool answers.
+   - **An empty tracked list.** Use the brands the user names; with none, Feed's longest runners in the industry (`creativity_search_feed_ads` with `industry`, sorted `longest`); then ask for three to five names.
+   - **Zero hits.** Widen once (drop the format, then the copy words and search by brand or industry), then use the web, and note the dead search in the Scope.
+   - **A brand not in Feed.** Several candidates come back with their page ids: pick one by its page id, or ask; never guess. None: read that brand on Meta's public Ad Library through your web search, mark it read on the web, and say that adding a brand is done in Creativity's Feed (the connector never adds one). A brand marked `capped`: its counts are a floor.
 2. **Public ad libraries.** Meta's public Ad Library, through your own web search: what runs and since when. It never shows spend or results.
 3. **The customers' own words.** Reddit threads and communities, public groups, forums, YouTube and TikTok comments, Q&A sites and product reviews, about the problem, the category and the competitors. With the Creativity connector, add the comments under the brand's own ads (`creativity_get_ad_comments`).
 4. **Experts, in four groups.** Studies; doctors and practitioners; expert blogs and press; regulators and the ad platforms' claims rules.

@@ -1,5 +1,6 @@
 {
   "name": "creativity",
+  "description": "Creativity's plugins for Claude.",
   "owner": {
     "name": "getcreativity LLC",
     "url": "https://www.creativity.run"
@@ -9,7 +10,7 @@
       "name": "creativity-strategist",
       "source": "./",
       "description": "Creativity's creative strategist for Claude: nine creative strategy skills, six commands (/strategy-run, /audit, /daily-check, /weekly-review, /monthly-review, /research) and the Creativity connector. It reads the workspaces you own or administer: Meta ad performance, creatives, AI tags, transcripts, comments, saved reports, the help center and, where Feed is open, competitor ads. Nothing changes in Meta; it writes only your saved reports and the feedback you send.",
-      "version": "2.4.0"
+      "version": "2.5.1"
     }
   ]
 }

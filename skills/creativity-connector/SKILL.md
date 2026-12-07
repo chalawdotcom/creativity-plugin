@@ -16,8 +16,9 @@ ad-tagging tool", it means this connector.
   workspace (brand) the user owns or administers. `creativity_get_workspaces` lists them with their
   access. With one workspace that has access, the tools use it. With several, a tool answers "Which
   workspace?" until its `workspace` argument (a slug or a name) is given: ask the user which brand,
-  then pass it on every call about that brand. Never put two workspaces' numbers in one answer
-  without naming each. Keep one Claude Project per brand.
+  then pass it on every call about that brand. The Feed tools need no answer: named none, they read
+  a workspace whose Feed is open. Never put two workspaces' numbers in one answer without naming
+  each. Keep one Claude Project per brand.
 - **Quote Creativity's numbers, never recompute them.** Every number is a stored value. A null or "—"
   means not available: say why (the tool gives the reason). Arithmetic on numbers already shown (a
   difference, a share, a sum) is allowed only with its inputs shown and the result labelled
@@ -37,13 +38,14 @@ ad-tagging tool", it means this connector.
   - `conflict` names the live report that already has that title: offer to update it or pick
     another title;
   - a deleted report is restored by its id or its exact title.
-- **Competitors: Creativity's Feed, where it is open.** In a workspace whose Feed is open
-  (`creativity_get_workspaces`' rules name them), competitor ads still running come from the Feed
-  tools: `creativity_search_feed_ads`, `creativity_get_feed_brand`, `creativity_get_feed_tracked` and
-  `creativity_get_feed_library`. Elsewhere they answer "Feed is not open", and competitor or market
-  research (their ads, angles, stores, reviews) uses your own web search: Reddit threads, articles and
-  Meta's public Ad Library. Neither carries spend or results; never present a web finding as a
-  Creativity number.
+- **Competitors: Creativity's Feed.** Competitor ads still running come from the Feed tools:
+  `creativity_search_feed_ads`, `creativity_get_feed_brand`, `creativity_get_feed_tracked` and
+  `creativity_get_feed_library`. They read Feed for every workspace of the account: where the
+  workspace's own Feed is closed, they answer through one where it is open and name it in `feed_via`
+  (say so; its tracked brands and saved ads are that workspace's, not the user's competitors). Only
+  when they answer "Feed is not open" does competitor or market research (their ads, angles, stores,
+  reviews) use your own web search: Reddit threads, articles and Meta's public Ad Library. Neither
+  carries spend or results; never present a web finding as a Creativity number.
 - **The brief lives with the user.** Margin, break-even CPA, target CPA and ROAS, the naming
   convention and the brand voice come from the brief or the brand context document in this
   conversation or Project. If there is none and profitability matters, ask for the contribution
@@ -71,8 +73,8 @@ ad-tagging tool", it means this connector.
 - **Research asks follow Creative Research.** "Track our competitors", "what is [brand] running",
   "spy on…", "get inspired by…", "break down [brand]'s ad", "research mode", a new audience or avatar
   to explore, and "research for the next cycle" are research, not lookups: load Creative Research.
-  Its held data is Creativity's Feed where `creativity_get_workspaces`' rules say Feed is open;
-  everything else is your own web search. Another brand's ad is research; one of ours is Creative
+  Its held data is Creativity's Feed (through any workspace where it is open); everything else is
+  your own web search. Another brand's ad is research; one of ours is Creative
   Analysis' winner breakdown; concepts straight from an analysis go to the Strategy Engine. End with
   its dashboard artifact and its three next steps.
 - **How-to questions about Creativity** ("where do I…", "how does tagging work") go to
