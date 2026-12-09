@@ -1,6 +1,6 @@
 {
   "name": "creativity-strategist",
-  "version": "2.5.2",
+  "version": "2.5.3",
   "description": "Creativity's creative strategist for Claude: nine creative strategy skills, six commands (/strategy-run, /audit, /daily-check, /weekly-review, /monthly-review, /research) and the Creativity connector. It reads the workspaces you own or administer: Meta ad performance, creatives, AI tags, transcripts, comments, saved reports, the help center and, where Feed is open, competitor ads. Nothing changes in Meta; it writes only your saved reports and the feedback you send.",
   "author": {
     "name": "getcreativity LLC",
@@ -16,5 +16,8 @@
     "ad creative"
   ],
   "privacyPolicyUrl": "https://www.creativity.run/legal/privacy",
+  "supportUrl": "https://www.creativity.run/help",
+  "documentationUrl": "https://www.creativity.run/help/ai-assistants/connect-claude",
+  "termsOfServiceUrl": "https://www.creativity.run/legal/terms",
   "icon": ".claude-plugin/icon.png"
 }

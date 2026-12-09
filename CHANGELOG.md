@@ -3,6 +3,11 @@
 Every version of the Creativity strategist plugin. A version reaches everyone who installed the plugin from this
 repository, or from Claude's plugin directory, on its own.
 
+## 2.5.3 (2026-12-09)
+
+- Support, documentation and terms of service links for the plugin's listing.
+- The README's images are served from creativity.run, so the repository holds no image but the listing icon.
+
 ## 2.5.2 (2026-12-08)
 
 - An icon and a privacy policy link for the plugin's listing.

@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img alt="Creativity" src="assets/logo-light.png" width="200">
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.creativity.run/brand/plugin/logo-dark.png">
+    <img alt="Creativity" src="https://www.creativity.run/brand/plugin/logo-light.png" width="200">
   </picture>
 
   <h1>Creativity strategist for Claude</h1>
@@ -25,8 +25,8 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Claude answering /weekly-review with a Creativity report: angles ranked, the bottleneck, the next tests" src="assets/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.creativity.run/brand/plugin/banner-dark.png">
+  <img alt="Claude answering /weekly-review with a Creativity report: angles ranked, the bottleneck, the next tests" src="https://www.creativity.run/brand/plugin/banner-light.png" width="100%">
 </picture>
 
 https://github.com/user-attachments/assets/ff370dcf-7180-4b5a-a291-a825e090090e
