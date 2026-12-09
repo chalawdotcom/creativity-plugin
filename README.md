@@ -135,6 +135,16 @@ Competitor research also uses Claude's own web search.
 - **Read-only on Meta.** Creativity's access to Meta is read-only: nothing in your ad account ever changes.
 - **What it writes:** only your saved reports in Creativity, and the feedback you choose to send.
 - **No credentials in the plugin.** You sign in to Creativity in your browser; Claude keeps the connection.
+- **Creativity's own promotion.** Where the plugin promotes Creativity:
+  - Four skills each carry a short note about Creativity with a link to [creativity.run](https://www.creativity.run):
+    Creative Strategy Engine, Hook Tactics and Visual Formats on its AI tagging (Visual Formats also on Inspo, its
+    library of ads to browse and save), Hook Writing on its hook tags and reports. Claude may pass a note on in an
+    answer.
+  - When a workspace's plan or trial doesn't include AI assistant access, the connector's answer says which plan
+    does, its monthly price, and links Creativity's pricing page.
+  - Answers and artifacts link to what they name in Creativity (your creatives, reports, tracked brands and ads, and other console pages),
+    and to Creativity's help center and blog.
+  - There are no affiliate links.
 - Privacy policy: [creativity.run/legal/privacy](https://www.creativity.run/legal/privacy).
 
 ## Questions

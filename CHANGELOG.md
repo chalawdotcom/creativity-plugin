@@ -3,6 +3,10 @@
 Every version of the Creativity strategist plugin. A version reaches everyone who installed the plugin from this
 repository, or from Claude's plugin directory, on its own.
 
+## 2.5.4 (2026-12-09)
+
+- The README says where the plugin promotes Creativity: a short note in four skills, the plan and pricing line when a workspace lacks AI access, and the links into Creativity.
+
 ## 2.5.3 (2026-12-09)
 
 - Support, documentation and terms of service links for the plugin's listing.
